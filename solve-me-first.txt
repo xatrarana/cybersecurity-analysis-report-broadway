@@ -2,4 +2,16 @@ I1Rhc2sxOiBEZWNyeXB0aW9uDQoNCkVuY3J5cHRpb24gQWxnb3JpdGhtOiAgIFN5bW1ldHJpYyhNb2Rl
 
 Hint: use base64
 
+Solved:
+wolfie@twinSoul MINGW64 ~
+$ echo 'I1Rhc2sxOiBEZWNyeXB0aW9uDQoNCkVuY3J5cHRpb24gQWxnb3JpdGhtOiAgIFN5bW1ldHJpYyhNb2Rlcm4pIFJDNA0KS2V5IExlbmd0aDogICAgIDE2Yml0IGVuY3J5cHRpb24gYWxnb3JpdGhtDQpLZXkgVmFsdWU6ICAgICAgNTE1MQ0KDQojVGFzazI6IERlY29kZQ0KDQpQYXNzd29yZCBGb3IgZGVjb2RlOiBrfGg4QDIrJlAuYDY5TA==' \
+  | base64 -d
+#Task1: Decryption
 
+Encryption Algorithm:   Symmetric(Modern) RC4
+Key Length:     16bit encryption algorithm
+Key Value:      5151
+
+#Task2: Decode
+
+Password For decode: k|h8@2+&P.`69L
