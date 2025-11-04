@@ -32,6 +32,7 @@ Key Value:      5151
 
 Password For decode: k|h8@2+&P.`69L
 ```
+![Solve-me-First](./screenshots/solve-me-first.png)
 
 ### Findings
 - **Task 1**: Requires RC4 decryption with key value `5151`
@@ -152,6 +153,8 @@ Address : Kathmandu, Nepal
 email : manetamang20@gmail.com, manraj@raechal.com.np
 linkedin: https://www.linkedin.com/in/manraj-tamang-0235961b7/
 ```
+![BCTextEncoder](./screenshots/bcttextencoder-1.png)
+![BCTextEncoder](./screenshots/bcttextencoder-2.png)
 
 ### Solution Process
 1. **Tool Identification**: BCTextEncoder Utility v. 1.00.7
@@ -220,7 +223,10 @@ tcp.flags.syn==1 && tcp.flags.ack==0
 - **Attack Type**: DoS attack characterized by high packet volume
 - **Attack Signature**: Excessive TCP packets, potential SYN flood
 
+![dos-attcker-ip](./screenshots/dos-attacker-ip.png)
+
 ---
+
 
 ## Challenge 5: Network Analysis - FTP Password Extraction
 
@@ -283,6 +289,10 @@ Find the correct FTP password from network traffic analysis.
 ### Expected Findings
 - **FTP Username**: Extracted from `USER` command
 - **FTP Password**: Extracted from `PASS` command (plain text in packet capture)
+
+![ftp-passwword-1](./screenshots/ftp-password-1.png)
+![ftp-passwword-2](./screenshots/ftp-password-2.png)
+![ftp-passwword-3](./screenshots/ftp-password-3.png)
 
 ---
 
