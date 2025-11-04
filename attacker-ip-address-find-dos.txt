@@ -1,0 +1,13 @@
+first method: Menu: Statistics → Conversations.
+
+Click the IPv4 tab.
+
+Click the Packets column header to sort descending (largest first).
+
+The top row shows the IP pair with the most packets.
+
+Select the top row (likely 10.20.30.40 ↔ 192.168.124.128 from your summary).
+
+
+second method: tcp.flags.reset == 1 && ip.src == 10.20.30.40
+tcp.flags.syn==1 && tcp.flags.ack==0
